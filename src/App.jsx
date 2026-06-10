@@ -24,7 +24,7 @@ function App() {
           <Route path='*' element={   <Error/>   } />
         </Routes>
 
-        <h1>Footer</h1>
+        <h1>dsaihdisauhdhiusadiu</h1>
       </BrowserRouter>
     </>
     
